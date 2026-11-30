@@ -942,7 +942,7 @@ a {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
   transition: transform 0.2s;
   /* Rung nhẹ 0.8s rồi nghỉ, lặp mỗi 4s; mỗi nút lệch nhịp một chút */
-  animation: fab-shake 4s ease-in-out infinite;
+  animation: fab-shake 3s ease-in-out infinite;
 }
 .fab-btn:hover,
 .fab-btn:focus-visible {
@@ -973,12 +973,12 @@ a {
   2.5%,
   7.5%,
   12.5% {
-    transform: rotate(-12deg);
+    transform: rotate(-20deg) scale(1.08);
   }
   5%,
   10%,
   15% {
-    transform: rotate(12deg);
+    transform: rotate(20deg) scale(1.08);
   }
 }
 @media (max-width: 760px) {
@@ -1008,7 +1008,7 @@ a {
   /* Nút liên hệ nổi vẫn rung với máy bật giảm chuyển động (theo yêu cầu),
      nhưng biên độ nhỏ hơn và thưa hơn */
   .fab .fab-btn {
-    animation: fab-shake-soft 6s ease-in-out infinite !important;
+    animation: fab-shake-soft 4s ease-in-out infinite !important;
   }
   .fab .fab-zalo {
     animation-delay: 0.3s !important;
@@ -1026,11 +1026,11 @@ a {
   2%,
   6%,
   10% {
-    transform: rotate(-7deg);
+    transform: rotate(-14deg);
   }
   4%,
   8%,
   12% {
-    transform: rotate(7deg);
+    transform: rotate(14deg);
   }
 }

@@ -1,40 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#BC6C25"/>
-      <stop offset="100%" style="stop-color:#DDA15E"/>
-    </linearGradient>
-    <linearGradient id="mic" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#ffffff"/>
-      <stop offset="100%" style="stop-color:#f0e6d6"/>
-    </linearGradient>
-  </defs>
-  <!-- Background circle -->
-  <circle cx="256" cy="256" r="250" fill="url(#bg)"/>
-  <circle cx="256" cy="256" r="230" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="3"/>
-  <!-- Microphone head -->
-  <rect x="216" y="100" width="80" height="140" rx="40" fill="url(#mic)"/>
-  <!-- Microphone body -->
-  <rect x="246" y="240" width="20" height="80" rx="4" fill="url(#mic)"/>
-  <!-- Microphone base -->
-  <rect x="206" y="310" width="100" height="16" rx="8" fill="url(#mic)"/>
-  <!-- Sound waves left -->
-  <path d="M180 150 Q160 170 180 190" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="6" stroke-linecap="round"/>
-  <path d="M160 130 Q130 170 160 210" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="5" stroke-linecap="round"/>
-  <!-- Sound waves right -->
-  <path d="M332 150 Q352 170 332 190" fill="none" stroke="rgba(255,255,255,0.7)" stroke-width="6" stroke-linecap="round"/>
-  <path d="M352 130 Q382 170 352 210" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="5" stroke-linecap="round"/>
-  <!-- Music notes -->
-  <circle cx="150" cy="280" r="12" fill="rgba(255,255,255,0.6)"/>
-  <rect x="160" y="240" width="4" height="40" fill="rgba(255,255,255,0.6)"/>
-  <path d="M164 240 Q180 230 164 220" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="4"/>
-  <circle cx="350" cy="260" r="12" fill="rgba(255,255,255,0.6)"/>
-  <rect x="360" y="220" width="4" height="40" fill="rgba(255,255,255,0.6)"/>
-  <path d="M364 220 Q380 210 364 200" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="4"/>
-  <!-- Text KD -->
-  <text x="256" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="72" fill="white" letter-spacing="8">KD</text>
-  <!-- Stars -->
-  <circle cx="180" cy="380" r="4" fill="rgba(255,255,255,0.8)"/>
-  <circle cx="332" cy="380" r="4" fill="rgba(255,255,255,0.8)"/>
-  <circle cx="256" cy="70" r="5" fill="rgba(255,255,255,0.9)"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#1E1330"/>
+  <rect x="196" y="96" width="120" height="200" rx="60" fill="#F5C518"/>
+  <path d="M148 236a108 108 0 0 0 216 0" fill="none" stroke="#F5C518" stroke-width="28" stroke-linecap="round"/>
+  <rect x="242" y="340" width="28" height="64" fill="#F5C518"/>
+  <rect x="176" y="392" width="160" height="28" rx="14" fill="#F5C518"/>
 </svg>
