@@ -289,6 +289,7 @@ a {
   color: var(--muted);
 }
 .status-dot {
+  position: relative;
   width: 9px;
   height: 9px;
   border-radius: 50%;
@@ -299,18 +300,28 @@ a {
 }
 .status.is-open .status-dot {
   background: var(--green);
-  box-shadow: 0 0 0 0 rgba(95, 224, 143, 0.6);
-  animation: ping 2.4s infinite;
+}
+/* Vòng sáng lan ra chỉ dùng transform/opacity để chạy trên GPU */
+.status.is-open .status-dot::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: var(--green);
+  animation: ping 2.4s ease-out infinite;
 }
 .status.is-closed .status-dot {
   background: var(--pink);
 }
 @keyframes ping {
-  70% {
-    box-shadow: 0 0 0 9px rgba(95, 224, 143, 0);
+  0% {
+    transform: scale(1);
+    opacity: 0.6;
   }
+  70%,
   100% {
-    box-shadow: 0 0 0 0 rgba(95, 224, 143, 0);
+    transform: scale(3);
+    opacity: 0;
   }
 }
 
@@ -333,7 +344,6 @@ a {
   12%,
   22% {
     opacity: 0.25;
-    text-shadow: none;
   }
   8%,
   18%,
