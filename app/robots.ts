@@ -1,17 +1,10 @@
-import { MetadataRoute } from 'next'
+import type { MetadataRoute } from 'next'
+import { SITE_URL } from '@/lib/site'
 
+// Không chặn /_next/: Googlebot cần tải CSS/JS trong đó để render trang đúng.
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = 'https://karaokedzung.com' // Thay bằng domain thực tế
-
   return {
-    rules: [
-      {
-        userAgent: '*',
-        allow: '/',
-        disallow: ['/api/', '/admin/'],
-      },
-    ],
-    sitemap: `${baseUrl}/sitemap.xml`,
+    rules: [{ userAgent: '*', allow: '/' }],
+    sitemap: `${SITE_URL}/sitemap.xml`,
   }
 }
-
