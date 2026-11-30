@@ -7,6 +7,7 @@ import FAQ from '@/components/FAQ'
 import Contact from '@/components/Contact'
 import Footer from '@/components/Footer'
 import MobileBar from '@/components/MobileBar'
+import FloatingButtons from '@/components/FloatingButtons'
 
 // Trang được render tĩnh trên server: Google đọc được toàn bộ nội dung ngay trong HTML.
 export default function Home() {
@@ -25,6 +26,7 @@ export default function Home() {
         <Contact />
       </main>
       <Footer />
+      <FloatingButtons />
       <MobileBar />
     </>
   )
