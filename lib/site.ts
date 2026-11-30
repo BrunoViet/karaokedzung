@@ -1,7 +1,7 @@
 // Nguồn dữ liệu duy nhất cho toàn site: nội dung hiển thị, metadata và JSON-LD đều đọc từ đây
 // để thông tin NAP (Name - Address - Phone) luôn nhất quán — yếu tố quan trọng của SEO địa phương.
 
-export const SITE_URL = 'https://karaokedzung.com'
+export const SITE_URL = 'https://www.karaokedzung.online'
 
 export const business = {
   name: 'Karaoke Dzũng',
