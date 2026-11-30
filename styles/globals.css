@@ -1005,4 +1005,32 @@ a {
     animation: none !important;
     transition: none !important;
   }
+  /* Nút liên hệ nổi vẫn rung với máy bật giảm chuyển động (theo yêu cầu),
+     nhưng biên độ nhỏ hơn và thưa hơn */
+  .fab .fab-btn {
+    animation: fab-shake-soft 6s ease-in-out infinite !important;
+  }
+  .fab .fab-zalo {
+    animation-delay: 0.3s !important;
+  }
+  .fab .fab-facebook {
+    animation-delay: 0.6s !important;
+  }
+}
+@keyframes fab-shake-soft {
+  0%,
+  14%,
+  100% {
+    transform: rotate(0);
+  }
+  2%,
+  6%,
+  10% {
+    transform: rotate(-7deg);
+  }
+  4%,
+  8%,
+  12% {
+    transform: rotate(7deg);
+  }
 }
